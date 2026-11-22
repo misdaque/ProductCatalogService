@@ -10,7 +10,7 @@ public interface IProductService {
 
     Product getProductById(long id);
 
-    Product createproduct(Product product);
+    Product createProduct(Product product);
 
     Product replaceProduct(Long id, Product product);
 }

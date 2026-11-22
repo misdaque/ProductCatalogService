@@ -17,7 +17,7 @@ public class Product extends BaseModel{
 
     private Double amount;
 
-    @ManyToOne(cascade = CascadeType.ALL)
+    @ManyToOne
     private Category category;
 
     private String imageUrl;

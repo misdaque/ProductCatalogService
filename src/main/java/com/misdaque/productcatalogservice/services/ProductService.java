@@ -44,7 +44,7 @@ public class ProductService implements IProductService {
     }
 
     @Override
-    public Product createproduct(Product product) {
+    public Product createProduct(Product product) {
 
         FakeStoreProductDto fakeStoreProductDto = from(product);
 

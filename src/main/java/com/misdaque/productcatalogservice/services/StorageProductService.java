@@ -11,7 +11,7 @@ import java.util.Optional;
 
 @Service
 @Primary
-public class StorageProductService implements  IProductService {
+public class StorageProductService implements IProductService {
 
     @Autowired
     private ProductRepo productRepo;
@@ -32,7 +32,7 @@ public class StorageProductService implements  IProductService {
     }
 
     @Override
-    public Product createproduct(Product product) {
+    public Product createProduct(Product product) {
         return productRepo.save(product);
     }
 

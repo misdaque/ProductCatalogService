@@ -61,7 +61,7 @@ public class ProductController {
 
         Product product = from(productDto);
 
-        productService.createproduct(product);
+        productService.createProduct(product);
 
         return new  ResponseEntity<>(from(product), HttpStatus.CREATED);
     }
